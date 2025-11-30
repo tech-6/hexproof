@@ -1,0 +1,27 @@
+{
+  "name": "hexproof",
+  "packageManager": "yarn@4.9.2",
+  "dependencies": {
+    "@nuxt/eslint": "^1.11.0",
+    "@nuxt/fonts": "^0.12.1",
+    "@nuxt/ui": "^4.2.1",
+    "@nuxthub/core": "^0.9.1",
+    "npm": "^11.6.4",
+    "nuxt": "^4.2.1",
+    "scryfall-api": "^4.0.4"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "wragler:dev": "wrangler dev",
+    "wrangler:types": "wrangler types"
+  },
+  "devDependencies": {
+    "@iconify-json/streamline": "^1.2.5",
+    "@nuxt/hints": "^1.0.0-alpha.2",
+    "@types/node": "^24.10.1",
+    "sass-embedded": "^1.93.3",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.51.0"
+  }
+}
